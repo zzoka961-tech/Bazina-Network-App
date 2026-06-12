@@ -1,7 +1,7 @@
 import React from "react";
 import { useQuery } from "@tanstack/react-query";
 import axios from "axios";
-import Replaycomment from "../../replaycomment/replaycomment";
+import Replaycomment from "../../Replaycomment/Replaycomment";
 import GetCommentReplies from "../../GetCommentReplies/GetCommentReplies.";
 import DeleteComment from "../../DeleteComment/DeleteComment";
 import UpdateComment from "../../UpdateComment/UpdateComment";
